@@ -36,14 +36,14 @@ Siga **rigorosamente** a ordem dos passos abaixo no seu terminal para configurar
 Faça o clone do projeto para a sua máquina local e entre na pasta:
 
 ```bash
-git clone https://github.com/SEU_USUARIO/NOME_DO_PROJETO.git
-cd NOME_DO_PROJETO
+git clone https://github.com/JeyDev10/ocr-cnh
+cd ocr-cnh
 ```
 ### Passo 2: Baixar o Arquivo do Modelo
 
 Para que a IA funcione, é obrigatório baixar os "cérebros" do modelo treinado que não vieram no repositório.
 
-Para realizar o download do arquivo `.zip` com os pesos do modelo [clique aqui](URL_DO_ARQUIVO).
+Para realizar o download do arquivo `.zip` com os pesos do modelo [clique aqui](https://drive.google.com/file/d/1K-vkloJcuvd-MP8f6ER08Uge0178TYaE/view?usp=sharing).
 
 Extraia o conteúdo baixado na raiz do projeto clonado.
 
@@ -89,7 +89,7 @@ O ecossistema deste projeto utiliza a biblioteca `taskipy` para simplificar a in
 
 **Iniciando a Interface Web:**
 
-Este comando levanta o servidor do Streamlit e abre a aplicação visual automaticamente no seu navegador padrão (geralmente na porta `http://localhost:8501`).
+Este comando sobe o servidor do Streamlit e abre a aplicação visual automaticamente no seu navegador padrão (geralmente na porta `http://localhost:8501`).
 
 ```bash
 task run
