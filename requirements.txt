@@ -1,0 +1,7 @@
+streamlit
+taskipy
+transformers==4.44.2
+torch
+pillow
+einops
+timm

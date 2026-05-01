@@ -1,0 +1,6 @@
+[tool.taskipy.tasks]
+# Para rodar a interface web, digite: task run
+run = "streamlit run app.py --server.port 8501"
+
+# Para rodar o script de teste puro (sem interface), digite: task teste
+teste = "python extrator_cnh.py"

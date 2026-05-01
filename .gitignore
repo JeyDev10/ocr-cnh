@@ -1,0 +1,15 @@
+# Ambientes Virtuais
+env/
+venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# 🚨 IMPORTANTE: Ignorar o modelo de IA pesado
+modelo_cnh_final/
+*.safetensors
+*.bin
+
+# Outros
+.vscode/
