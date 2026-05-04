@@ -31,7 +31,7 @@ if arquivo_upload is not None:
     # O Streamlit guarda a imagem na memória RAM
     imagem_pil = Image.open(arquivo_upload)
     
-    st.image(imagem_pil, caption="Imagem Original", use_container_width=True)
+    st.image(imagem_pil, caption="Imagem Original", width="stretch")
     
     if st.button("Extrair Informações", type="primary"):
         with st.spinner('Analisando documento...'):

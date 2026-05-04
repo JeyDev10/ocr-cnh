@@ -7,7 +7,7 @@ Este projeto utiliza o modelo Florence-2 da Microsoft (via Hugging Face) para re
 A concepção deste projeto envolveu um pipeline completo de Engenharia de Machine Learning, contando com o suporte de Inteligência Artificial para estruturação e otimização do código:
 
 1. **Geração de Dados Sintéticos (Sim2Real):** Para superar o desafio da falta de dados reais, foi criado um script que gera milhares de CNHs fictícias e aplica um "motor de caos" (via `Albumentations`). Isso adicionou ruídos do mundo real às imagens, como sombras, desfoque de movimento, mudanças de perspectiva e compressão de WhatsApp, preparando o modelo para cenários adversos.
-2. **Fine-Tuning Avançado:** O modelo base `microsoft/Florence-2-base` foi treinado utilizando uma GPU A100 no Google Colab Pro. O treinamento ajustou a rede neural para focar na estrutura do documento e extrair os dados principais diretamente no formato JSON.
+2. **Fine-Tuning Avançado:** O modelo base `microsoft/Florence-2-large` foi treinado utilizando uma GPU A100 no Google Colab Pro. O treinamento ajustou a rede neural para focar na estrutura do documento e extrair os dados principais diretamente no formato JSON.
 3. **Desenvolvimento da Interface:** O front-end foi projetado de forma desacoplada do motor de extração, utilizando Streamlit e controle de estado em memória para uma experiência de usuário fluida, com suporte a reset dinâmico da tela.
 
 ## 🛠️ Tecnologias Utilizadas
@@ -43,7 +43,7 @@ cd ocr-cnh
 
 Para que a IA funcione, é obrigatório baixar os "cérebros" do modelo treinado que não vieram no repositório.
 
-Para realizar o download do arquivo `.zip` com os pesos do modelo [clique aqui](https://drive.google.com/file/d/1K-vkloJcuvd-MP8f6ER08Uge0178TYaE/view?usp=sharing).
+Para realizar o download do arquivo `.zip` com os pesos do modelo [clique aqui](https://drive.google.com/file/d/1QVnei7cclPT7SjREm2mbOmw0lVwd2Seu/view?usp=sharing).
 
 Extraia o conteúdo baixado na raiz do projeto clonado.
 
