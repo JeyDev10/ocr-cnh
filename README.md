@@ -27,6 +27,12 @@ Devido ao limite de tamanho de arquivos do GitHub, os pesos da Inteligência Art
 
 ---
 
+## 💡 Dica de Uso
+
+O modelo apresenta melhor desempenho ao extrair dados de documentos CNH exportados pelo aplicativo oficial da CNH Digital.
+
+---
+
 ## 🚀 Passo a Passo Completo para Execução (Setup Local)
 
 Siga **rigorosamente** a ordem dos passos abaixo no seu terminal para configurar e executar o projeto com sucesso em qualquer sistema operacional.
